@@ -1,7 +1,7 @@
 name: textResourceModifier
 display-name: Text Resource Modifier
 version: 0.3.2
-author: TheRedDaemon
+author: TheRedDaemon & Krarilotus
 dependencies:
   framework: ">=3.0.8"
 meta:
